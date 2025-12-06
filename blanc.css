@@ -1,0 +1,37 @@
+body { 
+    background-color: #f0f0f0;
+     }
+
+h1 {
+    
+    font-size: 40px;
+   }
+.dir1{ 
+    text-align: center;
+    
+      }
+.dir2{ 
+    background-color:white;
+     text-align: center;
+      }
+img{
+    width: 600px;
+       }
+   
+.dir3{ 
+     max-width: 600px; 
+     margin: 0 auto; 
+     margin-top: auto;
+      }
+footer  {
+  display: flex; 
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+}
+
+
+
+      
+
+    
